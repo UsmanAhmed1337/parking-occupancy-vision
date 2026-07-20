@@ -1,0 +1,23 @@
+# Source footage — camera recordings of a real worksite. Never publish.
+data/*.mp4
+data/*.mov
+data/*.avi
+data/*.jpeg
+data/*.jpg
+data/*.png
+
+# Generated output
+*.mp4
+runs/
+data/*.csv
+
+# Model weights (large; custom weights are trained on private footage)
+models/
+*.pt
+
+.DS_Store
+__pycache__/
+*.pyc
+.vscode/
+.venv/
+venv/
